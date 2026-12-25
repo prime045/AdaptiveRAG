@@ -1,0 +1,14 @@
+# Linux + NVIDIA GPU environment (Python 3.10-3.12, CUDA 12.x driver).
+# Install vLLM FIRST: it pulls the matching torch build itself.
+#   pip install vllm
+#   pip install -r requirements.txt
+vllm>=0.6
+transformers>=4.44
+sentence-transformers>=3.0
+accelerate>=0.34
+bm25s>=0.2
+PyStemmer
+datasets>=2.20
+huggingface_hub
+numpy
+scikit-learn        # only needed by analyze_v2_errors.py

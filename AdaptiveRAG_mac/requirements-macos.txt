@@ -1,0 +1,12 @@
+# Apple-Silicon / macOS environment. Do not install vLLM on this machine.
+torch>=2.3
+transformers>=4.44
+sentence-transformers>=3.0
+accelerate>=0.34
+mlx-lm>=0.30
+bm25s>=0.2
+PyStemmer
+datasets>=2.20
+numpy
+safetensors
+huggingface_hub
